@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import './App.css';
 import { ButtonGroup } from 'devextreme-react/button-group';
 import type { ButtonGroupTypes } from 'devextreme-react/button-group';

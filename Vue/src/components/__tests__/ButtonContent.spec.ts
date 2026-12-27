@@ -8,4 +8,9 @@ describe('ButtonContent', () => {
     const wrapper = mount(ButtonContent);
     expect(wrapper.find('#container')).toBeTruthy();
   });
+
+  it('renders the DevExtreme widget', () => {
+    const wrapper = mount(ButtonContent);
+    expect(wrapper.find('.dx-widget').exists()).toBe(true);
+  });
 });
